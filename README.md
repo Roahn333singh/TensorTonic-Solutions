@@ -53,6 +53,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Size the KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-capacity |
 | Measure TTFT, TPOT and Throughput |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-latency-metrics |
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
+| Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
 | Create Searchable Chunk Embeddings |  | https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
 | Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
