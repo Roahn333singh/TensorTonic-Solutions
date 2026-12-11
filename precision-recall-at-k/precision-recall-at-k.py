@@ -1,20 +1,20 @@
-def precision_recall_at_k(recommended, relevant, k):
+def precision_recall_at_k(recommended: list, relevant: list, k: int) -> list[float]:
     """
-    Compute precision@k and recall@k for a recommendation list.
+    Returns [precision, recall] as a list of two floats.
     """
     # Write code here
-    # precision
-    p=0
-    for i in range(k):
-        if recommended[i] in relevant:
-            p+=1
-    precision=p/k
+    if len(recommended)>k:
+        recommended=recommended[:k]
+        
+    set_r=set(recommended)
+    set_re=set(relevant)
 
-            
-    recall=p/len(relevant)
+    commn=set_r & set_re
+    l=len(commn)
+
+    precision=l/k
+    recall=l/len(relevant)
 
     return [precision,recall]
 
-    
-            
     
