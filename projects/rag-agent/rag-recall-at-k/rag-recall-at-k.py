@@ -2,9 +2,6 @@ def recall_at_k(retrieved_ids: list[str], expected_ids: list[str], k: int) -> fl
     """
     Returns the fraction of unique expected ids found in the first k results.
     """
-    count=0
-
-    
     if k<len(retrieved_ids):
         retrieved_ids=retrieved_ids[:k]
 
