@@ -1,16 +1,8 @@
 import numpy as np
 
-def expected_value_discrete(x, p):
-    """
-    Returns: float expected value
-    """
-    # Write code here
-    x=np.array(x)
-    p=np.array(p)
-    ex=0
-    if np.sum(p)!=1:
-        raise ValueError("ValueError")
-    for i in range(len(x)):
-        ex+=np.sum(x[i]*p[i])
 
-    return ex
+def expected_value_discrete(x: list, p: list) -> float:
+  """Returns the expected value as a Python float."""
+  x_arr = np.asarray(x, dtype=float)
+  p_arr = np.asarray(p, dtype=float)
+  return float(np.dot(x_arr, p_arr))
