@@ -1,6 +1,5 @@
 import numpy as np
 
-
 def gradient_check_product_chain(
     a: float,
     b: float,
