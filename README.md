@@ -80,6 +80,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
 | Score a Path with a Safe Progress Bonus |  | https://www.tensortonic.com/projects/rl-environment/rl-env-progress-bonus |
 | Decide the Reward and Whether the Episode Ended |  | https://www.tensortonic.com/projects/rl-environment/rl-env-step-outcome |
+| Frame Energy in Decibels |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-energy |
 | Segment Embeddings | Build BERT input embeddings by summing learned token, position, and sentence-segment embedding vectors. | https://www.tensortonic.com/research/bert/bert-segment-embedding |
 | GAN Training Loop | Implement one GAN training iteration with separate discriminator and generator forward and update steps. | https://www.tensortonic.com/research/gan/gan-training-loop |
 | BatchNorm in ResNet | Implement ResNet batch normalization with channel statistics, learned scale and bias, and training or inference behavior. | https://www.tensortonic.com/research/resnet/resnet-batch-norm |
