@@ -92,6 +92,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Move an Agent on a Grid](https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Score a Path with a Safe Progress Bonus](https://www.tensortonic.com/projects/rl-environment/rl-env-progress-bonus?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Decide the Reward and Whether the Episode Ended](https://www.tensortonic.com/projects/rl-environment/rl-env-step-outcome?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Summarize Runs Across Seeds](https://www.tensortonic.com/projects/rl-environment/rl-env-summarize-runs?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Frame Energy in Decibels](https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-energy?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Segment Embeddings](https://www.tensortonic.com/research/bert/bert-segment-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build BERT input embeddings by summing learned token, position, and sentence-segment embedding vectors. |
 | [GAN Training Loop](https://www.tensortonic.com/research/gan/gan-training-loop?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one GAN training iteration with separate discriminator and generator forward and update steps. |
