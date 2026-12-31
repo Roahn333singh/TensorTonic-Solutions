@@ -116,6 +116,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Tokenization](https://www.tensortonic.com/research/transformer/transformers-tokenization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. |
 | [VGG Classifier Head](https://www.tensortonic.com/research/vgg/vgg-classifier?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build the VGG classifier by flattening spatial features and applying two ReLU hidden layers plus a logits projection. |
 | [VGG Configuration](https://www.tensortonic.com/research/vgg/vgg-config?utm_source=github&utm_medium=community&utm_campaign=solutions) | Generate the canonical convolution and max-pooling layer configuration for VGG11, VGG13, VGG16, or VGG19. |
+| [VGG Feature Extractor](https://www.tensortonic.com/research/vgg/vgg-feature-extractor?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a configuration-driven VGG feature extractor that alternates ReLU projections with 2x2 max pooling. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/tensorix?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
