@@ -114,6 +114,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Multi-Head Attention](https://www.tensortonic.com/research/transformer/transformers-multi-head-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build multi-head attention in PyTorch with learned projections, per-head scaled attention, concatenation, and output projection. |
 | [Positional Encoding](https://www.tensortonic.com/research/transformer/transformers-positional-encoding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement sinusoidal Transformer positional encodings in PyTorch with alternating sine and cosine dimensions. |
 | [Tokenization](https://www.tensortonic.com/research/transformer/transformers-tokenization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. |
+| [VGG Classifier Head](https://www.tensortonic.com/research/vgg/vgg-classifier?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build the VGG classifier by flattening spatial features and applying two ReLU hidden layers plus a logits projection. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/tensorix?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
