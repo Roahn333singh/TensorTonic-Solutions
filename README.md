@@ -117,6 +117,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [VGG Classifier Head](https://www.tensortonic.com/research/vgg/vgg-classifier?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build the VGG classifier by flattening spatial features and applying two ReLU hidden layers plus a logits projection. |
 | [VGG Configuration](https://www.tensortonic.com/research/vgg/vgg-config?utm_source=github&utm_medium=community&utm_campaign=solutions) | Generate the canonical convolution and max-pooling layer configuration for VGG11, VGG13, VGG16, or VGG19. |
 | [VGG Feature Extractor](https://www.tensortonic.com/research/vgg/vgg-feature-extractor?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a configuration-driven VGG feature extractor that alternates ReLU projections with 2x2 max pooling. |
+| [Complete VGG Network](https://www.tensortonic.com/research/vgg/vgg-full-network?utm_source=github&utm_medium=community&utm_campaign=solutions) | Assemble a complete VGG16 forward pass by composing the configured feature extractor with the classifier head. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/tensorix?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
